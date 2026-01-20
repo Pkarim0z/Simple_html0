@@ -15,32 +15,28 @@
         
         <main>
             <article>
-                <form action="">
+                <form>
                     <fieldset>
                         <legend>My Information</legend>
                         <p>
                             <label for="firstname">First Name :</label>
-                            <input type="text" id="firstname" name="firstname" placeholder="Madara" required autofocus>
+                            <input type="text" id="firstname" name="firstname" placeholder="Madara" autocomplete="on" required autofocus>
                         </p>
                         <p>
                             <label for="lastname">Last Name :</label>
-                            <input type="text" id="lastname" name="lastname" placeholder="Uchiha" required>
+                            <input type="text" id="lastname" name="lastname" placeholder="Uchiha" autocomplete="on" required>
                         </p>
                         <p>
                             <label for="password">Password :</label>
                             <input type="password" id="password" name="password" placeholder="secret" riquired>
                         </p>
-                    </fieldset>
-
-                    <br>
-
-                    <form action="">
-                        <fieldset>
-                            <legend>Send Me A Message</legend>
-                            <label for="message">Your Message</label> <br>
-                            <textarea name="message" id="message" placeholder="you can tap your text here!" rows="10" cols="35"></textarea>
-                        </fieldset>
-                    </form>
+        
+                            <p>
+                                <label for="message">Your Message</label> <br>
+                                <textarea name="message" id="message" placeholder="you can tap your text here!" rows="10" cols="35"></textarea>
+                            </p>
+                            
+                            <button type="submit">Submit</button> <button type="reset">Reset</button>
                 </form>
             </article>
         </main>
